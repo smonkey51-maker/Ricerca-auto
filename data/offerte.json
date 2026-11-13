@@ -1,5 +1,5 @@
 {
-  "aggiornato_al": "2026-11-11",
+  "aggiornato_al": "2026-11-13",
   "note_generale": "Dati raccolti da fonti giornalistiche e siti di case automobilistiche/concessionarie pubblicamente disponibili. Prezzi, rate e condizioni cambiano mensilmente: verificare sempre l'offerta reale presso il concessionario prima di firmare.",
   "offerte": [
     {
@@ -73,7 +73,7 @@
       "maxirata": null,
       "tan": "0%",
       "taeg": "3.71%",
-      "note": "Finanziamento \"Lancia Zero Pensieri\" (Stellantis Financial Services): zero interessi, zero maxirata, rata finale residua 0€, piano lineare pensato per uso cittadino su una selezione di vetture in pronta consegna. Campagna confermata anche a inizio ottobre 2026: verificare la data di scadenza corrente in concessionaria.",
+      "note": "Formula \"Zero Pensieri\" (Zero Interessi / Zero Maxirata) a piano lineare, pensata per uso cittadino su una selezione di vetture in pronta consegna. Non trovata conferma di rinnovo a novembre 2026 (ultima scadenza nota: 30/09/2026): verificare se ancora attiva in concessionaria.",
       "fonte_nome": "Motori.it",
       "fonte_url": "https://www.motori.it/lancia-ypsilon-zero-pensieri-ecco-come-averla-senza-maxirata/",
       "tipo": "Utilitaria"
@@ -892,7 +892,7 @@
       "maxirata": 12069.2,
       "tan": "0%",
       "taeg": "1.96%",
-      "note": "Motore 1.2 turbo benzina 100cv. Campagna \"senza anticipo, tasso zero\" ricorrente mensilmente. Richiede rottamazione di un veicolo omologato fino a Euro 5. Verificare la data di scadenza corrente in concessionaria.",
+      "note": "Motore 1.2 turbo benzina 100cv. Senza anticipo, tasso zero. Richiede rottamazione di un veicolo omologato fino a Euro 5. Confermata dal sito ufficiale Lancia, valida fino al 26/11/2026.",
       "fonte_nome": "ClubAlfa",
       "fonte_url": "https://www.clubalfa.it/601821-lancia-ypsilon-senza-anticipo-e-a-tasso-zero-con-la-nuova-offerta-di-ottobre-2026",
       "tipo": "Utilitaria"
@@ -1539,7 +1539,7 @@
       "maxirata": 12854.2,
       "tan": "0%",
       "taeg": "1.9%",
-      "note": "Listino 25.200€. Importo totale dovuto 19.201,73€ incl. spese istruttoria 420€ e spese di incasso mensili. Richiede rottamazione di un veicolo omologato fino a Euro 5. Campagna ricorrente: verificare la data di scadenza corrente in concessionaria.",
+      "note": "Listino 25.200€. Importo totale dovuto 19.201,73€ incl. spese istruttoria 420€ e spese di incasso mensili. Richiede rottamazione di un veicolo omologato fino a Euro 5. Confermata dal sito ufficiale Lancia, valida fino al 26/11/2026.",
       "fonte_nome": "Lancia IT",
       "fonte_url": "https://www.lancia.it/offerte-ypsilon/ypsilon-ibrida-finanziamento",
       "tipo": "Utilitaria"

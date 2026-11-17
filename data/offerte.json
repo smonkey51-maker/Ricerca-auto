@@ -1,5 +1,5 @@
 {
-  "aggiornato_al": "2026-11-15",
+  "aggiornato_al": "2026-11-17",
   "note_generale": "Dati raccolti da fonti giornalistiche e siti di case automobilistiche/concessionarie pubblicamente disponibili. Prezzi, rate e condizioni cambiano mensilmente: verificare sempre l'offerta reale presso il concessionario prima di firmare.",
   "offerte": [
     {
@@ -1784,6 +1784,25 @@
       "note": "Listino 38.700€, vantaggio cliente 8.850€. Finanziamento Hyundai Plus. Fonti divergenti sulla validità: la pagina ufficiale Hyundai per un allestimento simile indicava scadenza 30/10/2026, ripresa in un articolo di metà novembre: verificare se ancora attiva in concessionaria.",
       "fonte_nome": "alVolante",
       "fonte_url": "https://www.alvolante.it/news/come-risparmiare-fino-al-26-offerte-sulle-auto-novembre-2026-421673",
+      "tipo": "SUV"
+    },
+    {
+      "marca": "DS",
+      "modello": "3 Hybrid Pallas",
+      "tags": [
+        "nuova",
+        "maxirata-zero"
+      ],
+      "prezzo": 34350,
+      "anticipo": 10018,
+      "rata": 350,
+      "rate_numero": 48,
+      "maxirata": null,
+      "tan": "0%",
+      "taeg": "2.84%",
+      "note": "Finanziamento Lineare Promo DS: TAN fisso 0%, 48 rate da 350€, senza maxirata finale/Valore Futuro Garantito. Fonti dealer riportano anticipo leggermente diverso (10.030€ anziché 10.018€ del sito ufficiale) e scadenze divergenti (30/09, 31/10, 30/11/2026); si considera valida la scadenza più recente indicata dal sito ufficiale DS (30/11/2026).",
+      "fonte_nome": "DS Automobiles (ufficiale)",
+      "fonte_url": "https://www.dsautomobiles.it/modelli-ds/ds-3/offerte.html",
       "tipo": "SUV"
     }
   ]

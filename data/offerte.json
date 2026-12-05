@@ -1,5 +1,5 @@
 {
-  "aggiornato_al": "2026-12-03",
+  "aggiornato_al": "2026-12-05",
   "note_generale": "Dati raccolti da fonti giornalistiche e siti di case automobilistiche/concessionarie pubblicamente disponibili. Prezzi, rate e condizioni cambiano mensilmente: verificare sempre l'offerta reale presso il concessionario prima di firmare.",
   "offerte": [
     {
@@ -1135,7 +1135,7 @@
       "maxirata": 12121,
       "tan": "0%",
       "taeg": "2.07%",
-      "note": "Listino 19.990€, sconto 3.450€ con promo Fiat e rottamazione di un veicolo omologato fino a Euro 4. Campagna riconfermata esplicitamente a novembre 2026, valida fino al 30/11/2026.",
+      "note": "Listino 19.990€, sconto 3.450€ con promo Fiat e rottamazione di un veicolo omologato fino a Euro 4. Campagna mensile ricorrente, riconfermata a dicembre 2026 con le stesse condizioni (TAN 0%, TAEG 2,07%): prezzi bloccati e immatricolazioni valide fino al 28/12/2026.",
       "fonte_nome": "Ciociaria24",
       "fonte_url": "https://www.ciociaria24.net/fiat-500-hybrid-a-ottobre-torna-il-tasso-zero-149-euro-al-mese-senza-anticipo-205720.html",
       "tipo": "Utilitaria"
